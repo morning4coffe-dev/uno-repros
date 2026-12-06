@@ -1,0 +1,10 @@
+<Page x:Class="FlashRepro.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+  <StackPanel Padding="24,80,24,24" Spacing="16">
+    <TextBlock Text="1. Tap a field: the keyboard opens. 2. Hide it (Back / swipe down, or leave the app and come back). 3. Tap the same field again." TextWrapping="Wrap" />
+    <TextBox x:Name="Box" Header="TextBox" Text="Tap me" />
+    <RichEditBox x:Name="Rich" Header="RichEditBox" Height="160" />
+  </StackPanel>
+</Page>
