@@ -8,3 +8,4 @@ Minimal reproduction apps for [Uno Platform](https://github.com/unoplatform/uno)
 | [contentdialog-ios-safe-area](contentdialog-ios-safe-area) | [iOS] ContentDialog smoke layer doesn't cover the safe area |
 | [splash-dark-theme](splash-dark-theme) | Launch screen stays light on a dark phone (Android, iOS), see unoplatform/uno#8096 |
 | [richeditbox-keyboard-reshow](richeditbox-keyboard-reshow) | [Android] RichEditBox doesn't bring the soft keyboard back on a tap once it was dismissed |
+| [filesavepicker-md-duplicate-name](filesavepicker-md-duplicate-name) | [Android] FileSavePicker names a second .md file "Notes.md (1)" |

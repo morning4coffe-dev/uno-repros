@@ -1,0 +1,10 @@
+<Page x:Class="FlashRepro.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+  <StackPanel Padding="24,80,24,24" Spacing="16">
+    <TextBlock Text="Tap Save twice and keep the suggested name. The second file should be named 'Notes (1).md'." TextWrapping="Wrap" />
+    <Button x:Name="SaveButton" Content="Save Notes.md" Click="OnSave" />
+    <TextBlock x:Name="Result" TextWrapping="Wrap" />
+  </StackPanel>
+</Page>
