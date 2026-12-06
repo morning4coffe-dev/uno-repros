@@ -1,0 +1,21 @@
+<Page x:Class="UnoRepro.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+  <StackPanel Padding="16,140,16,16" Spacing="12">
+    <!-- 1. Double-tap (or double-click) a word: the selection flyout opens with its labels hidden (see code-behind). -->
+    <RichEditBox x:Name="Editor" Height="140" Loaded="Editor_Loaded" />
+
+    <!-- 2. Same problem without RichEditBox: icon-only AppBarButton + AppBarToggleButton in a CommandBarFlyout. -->
+    <Button x:Name="FlyoutHost" Content="Show CommandBarFlyout" Click="ShowFlyout_Click">
+      <FlyoutBase.AttachedFlyout>
+        <CommandBarFlyout Placement="Bottom">
+          <AppBarButton Icon="Cut" ToolTipService.ToolTip="Cut" />
+          <AppBarButton Icon="Copy" ToolTipService.ToolTip="Copy" />
+          <AppBarToggleButton Icon="Bold" ToolTipService.ToolTip="Bold" />
+          <AppBarToggleButton Icon="Italic" ToolTipService.ToolTip="Italic" />
+        </CommandBarFlyout>
+      </FlyoutBase.AttachedFlyout>
+    </Button>
+  </StackPanel>
+</Page>

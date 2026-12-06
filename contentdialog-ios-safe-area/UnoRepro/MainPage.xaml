@@ -1,0 +1,9 @@
+<Page x:Class="UnoRepro.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- Colored page background so the ContentDialog smoke layer is easy to see. -->
+  <Grid Background="LightSkyBlue" Padding="16,140,16,16">
+    <Button Content="Show ContentDialog" VerticalAlignment="Top" Click="ShowDialog_Click" />
+    <TextBlock VerticalAlignment="Bottom" Text="Bottom edge of page content" />
+  </Grid>
+</Page>
