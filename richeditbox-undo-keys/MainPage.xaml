@@ -1,0 +1,13 @@
+<Page x:Class="RebKeys.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+  <StackPanel Padding="24" Spacing="12" MaxWidth="640" HorizontalAlignment="Left">
+    <TextBlock TextWrapping="Wrap"
+               Text="Type in the box, then press Ctrl+Z (Cmd+Z on a Mac), Ctrl+Y and Ctrl+Shift+Z. The log shows the text after every key." />
+    <CheckBox x:Name="HandleOnPage" IsChecked="True"
+              Content="The page handles Ctrl+Z / Ctrl+Y itself (PreviewKeyDown sets e.Handled = true)" />
+    <RichEditBox x:Name="Editor" Height="80" AutomationProperties.AutomationId="Editor" />
+    <TextBlock x:Name="Log" FontFamily="Consolas" TextWrapping="Wrap" AutomationProperties.AutomationId="Log" />
+  </StackPanel>
+</Page>
