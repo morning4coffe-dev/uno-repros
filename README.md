@@ -9,4 +9,4 @@ Minimal reproduction apps for [Uno Platform](https://github.com/unoplatform/uno)
 | [splash-dark-theme](splash-dark-theme) | Launch screen stays light on a dark phone (Android, iOS), see unoplatform/uno#8096 |
 | [richeditbox-keyboard-reshow](richeditbox-keyboard-reshow) | [Android] RichEditBox doesn't bring the soft keyboard back on a tap once it was dismissed |
 | [filesavepicker-md-duplicate-name](filesavepicker-md-duplicate-name) | [Android] FileSavePicker names a second .md file "Notes.md (1)" |
-| [richeditbox-undo-keys](richeditbox-undo-keys) | RichEditBox: Undo runs after the key was handled, and Ctrl+Shift+Z undoes |
+| [richeditbox-undo-keys](richeditbox-undo-keys) | RichEditBox: Undo runs after the key was handled (unoplatform/uno#27338), and Ctrl+Shift+Z undoes (unoplatform/uno#27339) |
